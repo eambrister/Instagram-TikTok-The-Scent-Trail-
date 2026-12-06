@@ -29,7 +29,7 @@ Black-and-gold Instagram carousel. Upload slides in numbered order: Cover → Fr
 ![Woody](content/scent-mood-carousel/05-woody.png)
 
 
-## Holiday Gift Guide
+## Holiday Gift Guide — ⚠️ DO NOT POST (shows the flyer render bottle, not the real 10ml roller; being redone)
 
 Black-and-gold Instagram carousel, 1080×1350. Upload in numbered order: Cover → For Her → For Him → His & Hers → Shop all 12 → Order.
 
