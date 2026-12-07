@@ -31,7 +31,7 @@ Black-and-gold Instagram carousel. Upload slides in numbered order: Cover → Fr
 
 ## Holiday Gift Guide
 
-Black-and-gold Instagram carousel, 1080×1350. Upload in numbered order: Cover → For Her → For Him → His & Hers → Shop all 19 → Order. Mockup of the real 10ml roller bottles..
+Black-and-gold Instagram carousel built from real product photos, 1080×1350. Upload in numbered order: Cover → For Her → For Him → Fresh → Bold → Shop all 19 → Order.
 
 [Caption](content/holiday-gift-guide/caption.txt)
 
